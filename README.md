@@ -144,4 +144,4 @@ This project is developed for educational purposes as part of ME-41032 coursewor
 
 ---
 
-**Note:** This project was completed approximately 6 years ago. Code and documentation have been reconstructed for portfolio purposes. Core functionality and system design principles remain accurate to the original implementation.
+**Note:** This project was completed in 2018. Code and documentation have been reconstructed for portfolio purposes. Core functionality and system design principles remain accurate to the original implementation.
